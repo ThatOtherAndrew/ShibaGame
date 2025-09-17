@@ -19,3 +19,7 @@ We've only just landed, and I've had another idea: a Balatro-inspired game of ta
 It's 2am and I'm wrestling with Godot trying to figure out how to use the AssetLib to install Wakatime. Currently it just spews everything into the project root directory, which is a hot mess. I also am struggling to resize and scale the editor window on Wayland, which is a right old pain and I'm squinting at the screen like an old granny.
 
 Anyways, I think I've successfully initialised a new Godot project now? Time to get a basic lil something going in order to get a feel for this. In terms of game ideas, I think I'll also ditch the MIDI keyboard idea, as that's probably a good way to get absolutely _nuked_ in peer review.
+
+---
+
+It's now almost 5am and I've gotten a janky text field which lets you type in text. That's progress, I suppose.

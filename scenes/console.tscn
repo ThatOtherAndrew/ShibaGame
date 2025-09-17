@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://c57r0obom27f"]
+
+[ext_resource type="Script" uid="uid://df7vurt6omvkp" path="res://scripts/console.gd" id="1_gf67r"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gf67r")
+
+[node name="LineEdit" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 283.0
+offset_top = 541.0
+offset_right = 827.0
+offset_bottom = 595.0
+placeholder_text = "Console input..."
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 119.0
+offset_right = 895.0
+offset_bottom = 414.0
+autowrap_mode = 0
